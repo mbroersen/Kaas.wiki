@@ -7,8 +7,6 @@
 <dd></dd>
 <dt><a href="#Kaas/formatter">Kaas/formatter</a></dt>
 <dd></dd>
-<dt><a href="#StatusFormat">StatusFormat</a></dt>
-<dd><p>Created by mbroersen on 7/4/16.</p>
 </dd>
 </dl>
 
@@ -37,9 +35,6 @@
 ## Kaas/formatter
 **Kind**: global class  
 <a name="StatusFormat"></a>
-
-## StatusFormat
-Created by mbroersen on 7/4/16.
 
 **Kind**: global class  
 <a name="Kaas/formatter/AmountFormat_format"></a>

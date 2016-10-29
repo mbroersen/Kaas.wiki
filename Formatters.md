@@ -1,19 +1,7 @@
-## Classes
-
-<dl>
-<dt><a href="#Kaas/formatter">Kaas/formatter</a></dt>
-<dd></dd>
-<dt><a href="#Kaas/formatter">Kaas/formatter</a></dt>
-<dd></dd>
-<dt><a href="#Kaas/formatter">Kaas/formatter</a></dt>
-<dd></dd>
-</dd>
-</dl>
-
 ## Functions
 
 <dl>
-<dt><a href="#Kaas/formatter/AmountFormat_format">Kaas/formatter/AmountFormat:format(data, rowData)</a> ⇒ <code>*</code></dt>
+<dt><a href="#Kaas/formatter/AmountFormat_format">Kaas/formatter/AmountFormat:format(data, rowData)</a> ⇒ <code>String</code></dt>
 <dd></dd>
 <dt><a href="#Kaas/formatter/MoneyFormat_format">Kaas/formatter/MoneyFormat:format(data, rowData)</a> ⇒ <code>string</code></dt>
 <dd></dd>
@@ -21,25 +9,9 @@
 <dd></dd>
 </dl>
 
-<a name="Kaas/formatter"></a>
-
-## Kaas/formatter
-**Kind**: global class  
-<a name="Kaas/formatter"></a>
-
-## Kaas/formatter
-**Kind**: global class  
-**See**: Kaas/formatter/AmountFormat  
-<a name="Kaas/formatter"></a>
-
-## Kaas/formatter
-**Kind**: global class  
-<a name="StatusFormat"></a>
-
-**Kind**: global class  
 <a name="Kaas/formatter/AmountFormat_format"></a>
 
-## Kaas/formatter/AmountFormat:format(data, rowData) ⇒ <code>\*</code>
+## Kaas/formatter/AmountFormat:format(data, rowData) ⇒ <code>String</code>
 **Kind**: global function  
 
 | Param | Type |
@@ -51,19 +23,20 @@
 
 ## Kaas/formatter/MoneyFormat:format(data, rowData) ⇒ <code>string</code>
 **Kind**: global function  
+**See**: Kaas/formatter/AmountFormat:format  
 
-| Param |
-| --- |
-| data | 
-| rowData | 
+| Param | Type |
+| --- | --- |
+| data | <code>number</code> | 
+| rowData | <code>Object</code> | 
 
 <a name="Kaas/formatter/PercentageFormat_format"></a>
 
 ## Kaas/formatter/PercentageFormat:format(data, rowData) ⇒ <code>string</code>
 **Kind**: global function  
 
-| Param |
-| --- |
-| data | 
-| rowData | 
+| Param | Type |
+| --- | --- |
+| data | <code>number</code> | 
+| rowData | <code>Object</code> | 
 
